@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute to Marie Curie</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Marie_Curie_c._1920s.jpg/640px-Marie_Curie_c._1920s.jpg') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 30px;
+        }
+        
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .intro {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .intro img {
+            width: 200px;
+            border-radius: 50%;
+            border: 5px solid #3498db;
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: #3498db;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 4px solid #3498db;
+            border-radius: 50%;
+            top: 15px;
+            z-index: 1;
+        }
+        
+        .timeline-item:nth-child(odd)::after {
+            right: -10px;
+        }
+        
+        .timeline-item:nth-child(even)::after {
+            left: -10px;
+        }
+        
+        .timeline-content {
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .achievements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .achievement-card {
+            background-color: #e8f4fc;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        
+        blockquote {
+            font-style: italic;
+            border-left: 4px solid #3498db;
+            padding-left: 20px;
+            margin: 20px 0;
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .intro {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .timeline-item:nth-child(odd)::after,
+            .timeline-item:nth-child(even)::after {
+                left: 21px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Marie Curie</h1>
+        <p>A Pioneer in Radioactivity Research and the First Woman to Win a Nobel Prize</p>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Marie_Curie_c._1920s.jpg/640px-Marie_Curie_c._1920s.jpg" alt="Marie Curie portrait">
+            <div>
+                <h2>Introduction</h2>
+                <p>Marie Skłodowska Curie (1867-1934) was a Polish and naturalized-French physicist and chemist who conducted pioneering research on radioactivity. She was the first woman to win a Nobel Prize, the first person to win a Nobel Prize twice, and the only person to win a Nobel Prize in two scientific fields.</p>
+                <p>Her achievements included the development of the theory of radioactivity, techniques for isolating radioactive isotopes, and the discovery of two elements, polonium and radium.</p>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Timeline of Her Life</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1867</h3>
+                        <p>Born Maria Salomea Skłodowska in Warsaw, Poland</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1891</h3>
+                        <p>Moved to Paris to continue her studies at the University of Paris</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1895</h3>
+                        <p>Married Pierre Curie, a French physicist</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1898</h3>
+                        <p>Discovered polonium and radium with her husband Pierre</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1903</h3>
+                        <p>Awarded the Nobel Prize in Physics, shared with Pierre Curie and Henri Becquerel</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1906</h3>
+                        <p>Became the first female professor at the University of Paris after Pierre's death</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1911</h3>
+                        <p>Awarded the Nobel Prize in Chemistry for her work on radioactivity</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1934</h3>
+                        <p>Died from aplastic anemia, likely caused by exposure to radiation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Major Achievements</h2>
+            <div class="achievements">
+                <div class="achievement-card">
+                    <h3>Pioneering Radioactivity Research</h3>
+                    <p>Coined the term "radioactivity" and developed the theory of radioactivity</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Discovery of Elements</h3>
+                    <p>Discovered polonium (named after her native Poland) and radium</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Nobel Prizes</h3>
+                    <p>First woman to win a Nobel Prize and first person to win twice in different sciences</p>
+                </div>
+                <div class="achievement-card">
+                    <h3>Mobile X-ray Units</h3>
+                    <p>Developed mobile radiography units during World War I to assist battlefield surgeons</p>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2>Legacy and Impact</h2>
+            <p>Marie Curie's research fundamentally changed our understanding of matter and energy. Her work laid the foundation for numerous scientific advancements, including:</p>
+            <ul>
+                <li>Development of X-ray technology for medical diagnosis</li>
+                <li>Cancer treatments using radiation therapy</li>
+                <li>Nuclear energy and power generation</li>
+                <li>Radiometric dating methods</li>
+            </ul>
+            <p>She also broke significant barriers for women in science, inspiring generations of female scientists to pursue their passions despite societal constraints.</p>
+            
+            <blockquote>
+                "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less."
+                <footer>- Marie Curie</footer>
+            </blockquote>
+        </section>
+        
+        <section>
+            <h2>Learn More</h2>
+            <p>To learn more about Marie Curie's remarkable life and contributions to science, you can visit:</p>
+            <ul>
+                <li><a href="https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/" target="_blank">Nobel Prize Biography</a></li>
+                <li><a href="https://www.britannica.com/biography/Marie-Curie" target="_blank">Encyclopedia Britannica</a></li>
+                <li><a href="https://www.smithsonianmag.com/history/madame-curies-passion-74183598/" target="_blank">Smithsonian Magazine Article</a></li>
+            </ul>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Tribute to Marie Curie &copy; 2025 | Created with HTML and CSS</p>
+    </footer>
+</body>
+</html>
